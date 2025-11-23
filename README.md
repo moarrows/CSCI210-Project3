@@ -2,18 +2,18 @@
 
 You are working for a company that hires interns regularly and develops software in Linux. You are their favorite employee, and they asked you to write a **restricted** shell interpreter to be used by the interns. In this project, you are going to implement **rsh**, the **r**estricted **sh**ell, which will allow only a handful of commands to be executed from the shell prompt. To be precise, there are twelve commands that can be executed:
 
-1: cp  
-2: touch  
-3: mkdir  
-4: ls  
-5: pwd  
-6: cat  
-7: grep  
-8: chmod  
-9: diff  
-10: cd  
-11: exit  
-12: help  
+1: cp
+2: touch
+3: mkdir
+4: ls
+5: pwd
+6: cat
+7: grep
+8: chmod
+9: diff
+10: cd
+11: exit
+12: help
 
 The *help* command should print the list of commands as they appear above with the following header line added as the first line (in the standard output):
 
